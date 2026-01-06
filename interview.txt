@@ -1,0 +1,118 @@
+Here are **short, clear answers** to each question (ideal for interviews or quick revision):
+
+---
+
+**1. What is Python and why is it popular in Data Science?**
+Python is a high-level programming language popular in Data Science due to its simplicity, rich libraries (NumPy, Pandas, Scikit-learn), and strong community support.
+
+**2. Difference between List, Tuple, Set, and Dictionary**
+
+* **List**: Ordered, mutable
+* **Tuple**: Ordered, immutable
+* **Set**: Unordered, unique elements
+* **Dictionary**: Key–value pairs, unordered
+
+**3. What is a Lambda function?**
+A small anonymous function written in one line using `lambda`.
+
+**4. What is map(), filter(), reduce()?**
+
+* **map()**: Applies a function to all items
+* **filter()**: Filters items based on condition
+* **reduce()**: Reduces items to a single value
+
+**5. Difference between NumPy array and Python list?**
+NumPy arrays are faster, memory-efficient, and support vectorized operations.
+
+**6. What is Pandas used for?**
+Data manipulation, cleaning, analysis, and handling structured data.
+
+**7. How do you handle missing values?**
+Remove, fill with mean/median/mode, forward-fill, or use interpolation.
+
+**8. Difference between loc and iloc**
+
+* **loc**: Label-based indexing
+* **iloc**: Index-based (integer position)
+
+**9. What is Mean, Median, Mode?**
+
+* **Mean**: Average
+* **Median**: Middle value
+* **Mode**: Most frequent value
+
+**10. What is Variance and Standard Deviation?**
+Variance measures data spread; standard deviation is its square root.
+
+**11. What is Correlation?**
+Measures relationship strength between variables (ranges from -1 to +1).
+
+**12. What is Machine Learning?**
+A method where machines learn patterns from data without explicit programming.
+
+**13. Types of Machine Learning**
+
+* Supervised
+* Unsupervised
+* Semi-supervised
+* Reinforcement
+
+**14. Difference between Regression and Classification**
+
+* **Regression**: Predicts continuous values
+* **Classification**: Predicts categories
+
+**15. What is Linear Regression?**
+A model that predicts a continuous output using a linear relationship.
+
+**16. Assumptions of Linear Regression**
+Linearity, independence, homoscedasticity, normality, no multicollinearity.
+
+**17. What is R² score?**
+Explains how well the model fits the data (0 to 1).
+
+**18. What is Logistic Regression?**
+A classification algorithm that predicts probabilities using sigmoid function.
+
+**19. Why sigmoid function is used?**
+It converts values into probabilities between 0 and 1.
+
+**20. Difference between Linear and Logistic Regression**
+
+* Linear: Continuous output
+* Logistic: Categorical output
+
+**21. What is Margin in SVM?**
+Distance between the decision boundary and nearest data points.
+
+**22. What are Support Vectors?**
+Data points closest to the decision boundary.
+
+**23. What is Kernel Trick?**
+Transforms data into higher dimensions to make it separable.
+
+**24. Types of Kernels**
+Linear, Polynomial, RBF, Sigmoid
+
+**25. What is C parameter in SVM?**
+Controls trade-off between margin size and classification error.
+
+**26. What is Train-Test Split?**
+Dividing data into training and testing sets.
+
+**27. Difference between Batch and Streaming**
+
+* **Batch**: Processes large data chunks
+* **Streaming**: Processes real-time data
+
+**28. What is ETL?**
+Extract, Transform, Load – a data integration process.
+
+**29. Difference between Bias and Variance**
+
+* **Bias**: Error from oversimplified model
+* **Variance**: Error from overly complex model
+
+---
+
+
